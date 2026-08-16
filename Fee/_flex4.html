@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flexbox Layout</title>
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: black;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        .container {
+            width: 90%;
+            height: 700px;
+            margin: 30px auto;
+            border: 2px solid white;
+        }
+
+        .header {
+            height: 120px;
+            display: flex;
+            border-bottom: 2px solid white;
+        }
+
+        .logo {
+            width: 50%;
+            padding: 15px;
+            border-right: 2px solid white;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .links {
+            width: 50%;
+            padding: 15px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .middle {
+            height: 476px;
+            position: relative;
+            border-bottom: 2px solid white;
+        }
+
+        .box1 {
+            position: absolute;
+
+            top: 50px;
+            left: 42%;
+
+            width: 240px;
+            height: 175px;
+
+            background-color: #08a9ed;
+        }
+
+        .box2 {
+            position: absolute;
+
+            top: 145px;
+            left: 53%;
+
+            width: 230px;
+            height: 170px;
+
+            background-color: #08a9ed;
+        }
+
+        .footer {
+            height: 100px;
+            display: flex;
+        }
+
+        .footer1 {
+            width: 50%;
+            height: 100%;
+            padding: 15px;
+            border-right: 2px solid white;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .footer2 {
+            width: 50%;
+            height: 100%;
+            padding: 15px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+
+            <div class="logo">
+                Logo
+            </div>
+
+            <div class="links">
+                Links
+            </div>
+
+        </div>
+        <div class="middle">
+
+            <div class="box1"></div>
+
+            <div class="box2"></div>
+
+        </div>
+        <div class="footer">
+
+            <div class="footer1">
+                Footer1
+            </div>
+
+            <div class="footer2">
+                Footer2
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

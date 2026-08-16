@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Author" content="Cookies and Cream">
+    <meta name="Description" content="Create Login Form">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2.LOGIN SYSTEM</title>
+    <style>
+        *{
+            margin:0px ;
+            padding:0px ;
+            box-sizing:border-box ;
+        }
+        body{
+            min-height:100dvh ;
+            background-color:#593f26 ;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+            display:flex ;
+            justify-content:center ;
+            align-items:center ;
+        }
+        section{
+            background-color:rgb(204, 166, 135) ;
+            width: 20rem ;
+            padding:1rem ;
+            border-radius:8px ;
+            box-shadow: 0 5px 10px #593f26 ;
+            font-size:1.2rem ;
+            display:flex ;
+            justify-content:center ;
+        }
+        input{
+            height:40px ;
+            padding:2px 10px ;
+            font-size:1.1rem ;
+            width: 100% ;
+            outline:none ;
+            border:none ;
+            border-radius:8px ;
+            background-color:#593f26 ;
+        }
+    </style>
+</head>
+<body>
+  <section>
+    <main>
+        <form action="#" method="get">
+            <h2 style="text-align:center;">Login</h2>
+            <br>
+            <input type="email"
+                   id = "email"
+                   name="email"
+                   placeholder="Enter your email"
+                   minlength="3"
+                   maxlength="15"
+                   required>
+            <br><br>
+            <label for="password">Password</label><br/>
+            <input type="password"
+                   id = "password"
+                   name="password"
+                   placeholder="Enter your password"
+                   minlenght="3"
+                   maxlength="8"
+                   required/>
+            <br/><br/>
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+   
+  </section>
+</body>
+</html>

@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rectangular Boxes</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#222;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    font-family:Arial, sans-serif;
+}
+
+.container{
+    width:900px;
+    border:2px solid white;
+}
+
+.header{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+}
+
+.header div{
+    border:1px solid white;
+    color:white;
+    padding:15px;
+    font-size:22px;
+}
+
+.main{
+    height:450px;
+    border-left:1px solid white;
+    border-right:1px solid white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+}
+
+.rect{
+    width:260px;
+    height:140px;
+    background:#12A8FF;
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:22px;
+    border-radius:5px;
+}
+
+.footer{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+}
+
+.footer div{
+    border:1px solid white;
+    color:white;
+    padding:15px;
+    font-size:22px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="top"></div>
+
+    <div class="header">
+        <div>Logo</div>
+        <div>Links</div>
+    </div>
+
+    <div class="main">
+
+        <div class="rect">
+            Bigger Rectangular Box
+        </div>
+
+        <div class="rect">
+            Bigger Rectangular Box
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <div>Footer1</div>
+        <div>Footer2</div>
+    </div>
+
+</div>
+
+</body>
+</html> 

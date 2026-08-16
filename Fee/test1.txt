@@ -1,0 +1,19 @@
+Ques1. what do you know about functions?
+Ans: Functions are a block of pre defined code which are reuseable which we can call whenever we want,
+and not write same block of code over and over again.
+
+Ques2. What is layout?
+Ans: Layout is way in which different elements are arranged on a web page.
+    it contains items such as header,footer,main content,links,footer etc..
+
+Ques3. What do you know about flex layout?
+Ans: flex bkox layout is useful in creating responsive layout designs without using complicated methods.
+     Flex box layout makes it easier to arrange,distribute and align items in an web applivcation or page.
+
+Ques4. What is th eneed of grid layout?
+Ans: Grid layout is used to create 2D layouts meaning you can create both rows and columns.
+
+Ques5. What is the use of Github?
+Ans: Github is used to store your project in the cloud which means even if your machine charshes your matrial will be safe on the cloud and 
+you can retrive it anytime.
+its is an open sourece collabrative space where many people can work on same project simultaniosly.

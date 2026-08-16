@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Layout</title>
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#222;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:900px;
+    border:2px solid white;
+}
+
+.row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+}
+
+.box{
+    border:1px solid white;
+    color:white;
+    padding:15px;
+    font-size:22px;
+}
+
+.middle{
+    height:220px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+}
+
+.center{
+    border:1px solid white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.square{
+    width:150px;
+    height:150px;
+    background:#0099ff;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    font-size:22px;
+    border-radius:5px;
+}
+
+.footer{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+}
+
+.footer div{
+    border:1px solid white;
+    color:white;
+    padding:15px;
+    font-size:22px;
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="row">
+        <div class="box">Logo</div>
+        <div class="box">Links</div>
+    </div>
+    <div class="middle">
+        <div class="center">
+            <div class="square">
+                Small<br>Square Box
+            </div>
+        </div>
+        <div class="center">
+            <div class="square">
+                Small<br>Square Box
+            </div>
+        </div>
+
+    </div>
+    <div class="footer">
+        <div>Footer1</div>
+        <div>Footer2</div>
+    </div>
+
+</div>
+
+</body>
+</html> 
